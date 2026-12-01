@@ -3,6 +3,10 @@
 Release notes for the Spearfish platform. Entries are summarized at the product level;
 internal details are omitted.
 
+## 2026-11-30
+- Strengthened access controls on tenant administration and account management.
+- Web app: Fixed the feedback item dialog's Assignee field showing stray text.
+
 ## 2026-11-27
 - Maintenance and reliability improvements.
 
