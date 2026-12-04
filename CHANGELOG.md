@@ -3,6 +3,23 @@
 Release notes for the Spearfish platform. Entries are summarized at the product level;
 internal details are omitted.
 
+## 2026-12-03
+- Added reviewing and confirming planned changes from Claude and other connected AI apps through the Claude connector, covering workflows and their runs, rulesets, signal definitions, QA form publishing and dashboard publishing; changes to signal definitions, QA forms and dashboard publishing now always ask for confirmation first.
+- Added a dashboard layout preview in Claude when the Claude connector reads, drafts or edits a dashboard.
+- Added a way for the Claude connector to send you to the web app to enter integration credentials, so credentials never pass through the conversation.
+- Improved the Claude connector to list only the tools your access allows and to return structured results from its planning and common read tools.
+- Improved starting, submitting and forking workflow runs so a retried request no longer starts a second run.
+- Fixed decision review items in the inbox showing a ruleset score as a confidence percentage.
+- Fixed the copilot sometimes saying it could not edit a dashboard because it lacked the tools to do so.
+- Improved the copilot's explanation when a confirmed change is refused because your access changed.
+- Fixed a user's roles failing to load in user management.
+- Strengthened protection of sign-in links, account sessions and real-time connections.
+- Web app: Added a Data Model page for administrators, with a Business view of domains, entities and attributes in plain terms and a Data view of tables and columns, plus search and shareable links.
+- Web app: Improved the table and column browser in the dashboard query editor, with keyboard-accessible column details, clearer column markers and a retry when loading fails.
+- Web app: Removed the Signal Config admin page and its subjects, tiers, personas and vocabularies tabs; a signal's allowed answers now offer your shared value sets to reuse.
+- Web app: Fixed chart x axes not following the x column's field format, and date-time labels in charts showing inconsistent times.
+- Web app: Fixed the dialog closing too early when importing or creating the first workspace.
+
 ## 2026-11-30
 - Strengthened access controls on tenant administration and account management.
 - Web app: Fixed the feedback item dialog's Assignee field showing stray text.
