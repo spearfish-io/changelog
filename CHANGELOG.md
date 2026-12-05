@@ -3,6 +3,18 @@
 Release notes for the Spearfish platform. Entries are summarized at the product level;
 internal details are omitted.
 
+## 2026-12-04
+- Added reading and editing your data model from Claude and other connected AI apps through the Claude connector, covering entities and attributes, your own value sets, your wording for terms, categories and reference sets; every change is planned first and runs only after you confirm it. ([details](details/2026-12-04-data-model-in-claude-connector.md))
+- Improved data model edits so a change based on an out-of-date copy is refused instead of overwriting someone else's change, and values maintained by a published signal can no longer be overwritten by hand.
+- Strengthened access control for reading your data model; everyone who could already read signal definitions keeps access.
+- Added a new ruleset structure in which each decision and result holds the inputs, lookups, facts and tests it uses, with problems reported where they occur; existing rulesets keep working.
+- Added the option for interaction outcome rulesets to leave out a confidence score, and for an existing outcome ruleset to move to this in a new version.
+- Fixed a ruleset check suggestion that named a column that does not exist.
+- Web app: Updated the ruleset editor for the new ruleset structure: each decision card holds its own inputs, lookups, facts, table and tests, parts can be moved between decisions and results, and tests are grouped by decision.
+- Web app: Added an optional formula description to ruleset results, shown in review reasoning.
+- Web app: Added a Show retired toggle to the rulesets list; retired rulesets are now hidden until it is turned on.
+- Web app: Fixed the signal editor's allowed answers field showing an error instead of the free-text editor for users without data model access.
+
 ## 2026-12-03
 - Added reviewing and confirming planned changes from Claude and other connected AI apps through the Claude connector, covering workflows and their runs, rulesets, signal definitions, QA form publishing and dashboard publishing; changes to signal definitions, QA forms and dashboard publishing now always ask for confirmation first.
 - Added a dashboard layout preview in Claude when the Claude connector reads, drafts or edits a dashboard.
