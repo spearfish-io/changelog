@@ -3,6 +3,16 @@
 Release notes for the Spearfish platform. Entries are summarized at the product level;
 internal details are omitted.
 
+## 2026-12-06
+- Added inbox reviews of whether an interaction counts in your reported numbers; the reviewer's answer corrects the decision on the next update.
+- Improved placement and conversion credit reviews in the inbox to name placements and show each credited touch's channel, date, talk time and, where available, recording link.
+- Added a link from conversion credit reviews to the contact in HubSpot.
+- Improved the Claude connector's ruleset tools: it can list decision contracts, and its plans for activating or retiring a ruleset, drafting one, or deleting a reference set now show what uses or depends on them.
+- Improved the in-app copilot to walk you through a task on screen, one highlighted step at a time, instead of listing numbered steps.
+- Fixed archiving a signal, or clearing its allowed answers, removing a value set a ruleset still uses, which made the ruleset's next save fail.
+- Improved data imports from NICE CXone, HubSpot, VisionLink, CallRail and RingCentral: long backfills resume where they stopped, a provider that stops responding no longer stalls an import, and an incomplete import is reported as partial instead of silently missing records.
+- Fixed VisionLink imports that stopped part-way, and VisionLink backfills, skipping records.
+
 ## 2026-12-04
 - Added reading and editing your data model from Claude and other connected AI apps through the Claude connector, covering entities and attributes, your own value sets, your wording for terms, categories and reference sets; every change is planned first and runs only after you confirm it. ([details](details/2026-12-04-data-model-in-claude-connector.md))
 - Improved data model edits so a change based on an out-of-date copy is refused instead of overwriting someone else's change, and values maintained by a published signal can no longer be overwritten by hand.
