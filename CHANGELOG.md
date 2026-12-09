@@ -3,6 +3,16 @@
 Release notes for the Spearfish platform. Entries are summarized at the product level;
 internal details are omitted.
 
+## 2026-12-08
+- Added setting a dashboard workspace to active, disabled or onboarding from Claude and other connected AI apps through the Claude connector; the change is planned first and runs only after you confirm it.
+- Improved confirming changes from Claude and other connected AI apps: when the app does not show the confirmation card, the Claude connector asks with a form instead, and a change confirmed both ways runs only once.
+- Web app: Redesigned the ruleset page into Input, Rules, Tests, Output and History tabs, with a Used by column and filter for inputs, decisions that fold and switch between plain words and a table, a failing-tests filter, and every contract output shown with what produces it.
+- Web app: Added links from each credited touch in conversion credit reviews to its transcript, plus a recording link for call-tracking touches.
+- Web app: Improved copilot walkthroughs in the dashboard, QA form, signal and ruleset editors: the copilot can point at their main tabs and buttons and open tabs and menus for you, while anything that saves, publishes, deletes or runs is only highlighted for you to press, and greyed-out buttons are no longer offered.
+- Web app: Improved dialogs and confirmations to open beside the copilot, so you can keep talking to it while one is open.
+- Web app: Fixed the copilot not learning that one of its on-screen actions had failed; it now sees the failure on its next turn and can correct it.
+- Web app: Applied security updates.
+
 ## 2026-12-06
 - Added inbox reviews of whether an interaction counts in your reported numbers; the reviewer's answer corrects the decision on the next update.
 - Improved placement and conversion credit reviews in the inbox to name placements and show each credited touch's channel, date, talk time and, where available, recording link.
