@@ -3,6 +3,17 @@
 Release notes for the Spearfish platform. Entries are summarized at the product level;
 internal details are omitted.
 
+## 2026-12-09
+- Added a recommended "Spearfish key" option for Anthropic, OpenAI and Deepgram connections, with nothing to enter; your own key remains an option, and switching to the Spearfish key removes any key you had stored.
+- Added integration tools to the Claude connector: Claude and other connected AI apps can list the available integrations, read each one's setup guide, check and test your connections, and list a connection's setting choices, without ever showing stored credentials.
+- Improved the copilot so that a question that reaches its research limit ends with a summary of what it found and any clarifying questions, instead of no reply.
+- Improved dashboard filters: a filter whose list of choices points at data that does not exist is refused when the view is saved, and an existing one reports a clear error instead of a general failure.
+- Fixed a custom data-model attribute or value set name that is too long causing an error instead of a message naming the field.
+- Web app: Added choosing which data-model entity a signal describes, a Classification answer type in which the AI selects one option from a list, attribute IDs generated from the signal's name, and Attribute of, Answer and Entity columns and filters on the signals list. ([details](details/2026-12-09-signals-as-data-model-attributes.md))
+- Web app: Simplified workflow run statuses to running, waiting, succeeded, failed and cancelled; failed runs can be filtered as partial failure, interrupted or timed out, and bookmarked filters using the old names still work.
+- Web app: Fixed the Configure Authentication dialog on a connection's page showing no sign-in methods, a sign-in button instead of a key field, or no key field for some integrations.
+- Web app: Fixed a brief error page after an update to the app; an open tab now reloads onto the new version instead.
+
 ## 2026-12-08
 - Added setting a dashboard workspace to active, disabled or onboarding from Claude and other connected AI apps through the Claude connector; the change is planned first and runs only after you confirm it.
 - Improved confirming changes from Claude and other connected AI apps: when the app does not show the confirmation card, the Claude connector asks with a form instead, and a change confirmed both ways runs only once.
