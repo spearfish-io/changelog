@@ -3,6 +3,14 @@
 Release notes for the Spearfish platform. Entries are summarized at the product level;
 internal details are omitted.
 
+## 2026-12-10
+- Added automatic connection for Claude Team and Enterprise organizations: once your Claude organization and your Spearfish workspace are set to trust each other, existing members can use the Spearfish connector in Claude without signing in one by one. ([details](details/2026-12-10-claude-auto-connect.md))
+- Improved the Claude connector: it now shows the Spearfish icon and description, and a connector sign-in stays valid for up to 90 days while it is in use, ending sooner when you change your password or two-factor settings.
+- Improved process step evidence checks: script lines that can never be heard on a call are marked not observable instead of being judged.
+- Fixed cancelling a workflow run so that a step already in progress is told to stop.
+- Strengthened protection of account sign-in and of sign-in credentials.
+- Web app: Fixed a cancelled workflow run not always showing the Run cancelled notice and its reason.
+
 ## 2026-12-09
 - Added a recommended "Spearfish key" option for Anthropic, OpenAI and Deepgram connections, with nothing to enter; your own key remains an option, and switching to the Spearfish key removes any key you had stored.
 - Added integration tools to the Claude connector: Claude and other connected AI apps can list the available integrations, read each one's setup guide, check and test your connections, and list a connection's setting choices, without ever showing stored credentials.
