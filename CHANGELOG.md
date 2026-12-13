@@ -3,6 +3,15 @@
 Release notes for the Spearfish platform. Entries are summarized at the product level;
 internal details are omitted.
 
+## 2026-12-12
+- Added workspace inbox settings through the API: a workspace can define its own inbox item types, give a platform item type its own name, and adjust a platform type's default severity, ranking, attention threshold, response time targets and dispositions for itself.
+- Added links on inbox items to the related interaction, transcript or evaluation, and to the matching record in supported apps such as HubSpot and CallRail.
+- Renamed the Claude connector to Spearfish Copilot.
+- Strengthened protection of sensitive personal attributes such as date of birth, gender, disability and military status: they are now withheld from data views and queries unless access to them is explicitly allowed.
+- Fixed reprocessing of contact center data occasionally creating duplicate records.
+- Web app: Improved the inbox: its type filters and labels follow your workspace's item types, including alert and feedback items, Needs attention follows each type's own severity and response time rules, and an item's details show its links.
+- Web app: Updated the description shown in link previews of the app to "Spearfish Contextual Intelligence Platform".
+
 ## 2026-12-10
 - Added automatic connection for Claude Team and Enterprise organizations: once your Claude organization and your Spearfish workspace are set to trust each other, existing members can use the Spearfish connector in Claude without signing in one by one. ([details](details/2026-12-10-claude-auto-connect.md))
 - Improved the Claude connector: it now shows the Spearfish icon and description, and a connector sign-in stays valid for up to 90 days while it is in use, ending sooner when you change your password or two-factor settings.
