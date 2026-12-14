@@ -3,6 +3,13 @@
 Release notes for the Spearfish platform. Entries are summarized at the product level;
 internal details are omitted.
 
+## 2026-12-13
+- Improved reliability of reprocessing large volumes of data.
+- Fixed placements in attribution and conversion credit data not always matching the placement list because of differences in letter case.
+- Fixed deleting a dashboard query, vocabulary or decision document that is still in use occasionally returning a general error instead of saying it is in use.
+- Web app: Added Inbox Types pages under Administration: see your workspace's inbox item types, edit their message templates with a live preview, and tune a platform type's severity, response time targets and outcomes for your workspace.
+- Web app: Fixed submitting a manual evaluation before the interaction had finished loading failing with an error; Submit now waits until the interaction's agent is known.
+
 ## 2026-12-12
 - Added workspace inbox settings through the API: a workspace can define its own inbox item types, give a platform item type its own name, and adjust a platform type's default severity, ranking, attention threshold, response time targets and dispositions for itself.
 - Added links on inbox items to the related interaction, transcript or evaluation, and to the matching record in supported apps such as HubSpot and CallRail.
