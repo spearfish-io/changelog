@@ -3,6 +3,13 @@
 Release notes for the Spearfish platform. Entries are summarized at the product level;
 internal details are omitted.
 
+## 2026-12-14
+- Improved reliability of importing and rebuilding large volumes of integration data.
+- Fixed contacts from a contact center skill excluded from a connection reappearing after the connection's data was reprocessed.
+- Web app: Added creating your workspace's own inbox item types and editing their versions under Administration → Inbox Types: set a type's label, category, severity rules, response time targets, outcomes and template fields, then activate or retire a version.
+- Web app: Fixed people pickers for reassigning, assigning and escalating inbox items and for alert and subscription recipients listing only the first 100 users; they now search everyone in your workspace as you type, and Reassign and Assign open a dialog with a paged list of people.
+- Web app: Fixed the inbox's Team workload list leaving out assignees with active work in larger workspaces.
+
 ## 2026-12-13
 - Improved reliability of reprocessing large volumes of data.
 - Fixed placements in attribution and conversion credit data not always matching the placement list because of differences in letter case.
