@@ -3,6 +3,9 @@
 Release notes for the Spearfish platform. Entries are summarized at the product level;
 internal details are omitted.
 
+## 2026-12-15
+- Fixed Claude sometimes asking you to confirm a Spearfish Copilot action with a form while also showing the action's confirmation card, which left the card's Confirm button not working; Claude now asks you to press Confirm on the card.
+
 ## 2026-12-14
 - Improved reliability of importing and rebuilding large volumes of integration data.
 - Fixed contacts from a contact center skill excluded from a connection reappearing after the connection's data was reprocessed.
