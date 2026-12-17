@@ -3,6 +3,12 @@
 Release notes for the Spearfish platform. Entries are summarized at the product level;
 internal details are omitted.
 
+## 2026-12-16
+- Changed the platform's built-in inbox item types to one per category: Alert, Decision review, Action request and Task complete. Existing items of the former, more specific types now belong to your workspace's own item types, with their history and links kept; new alerts default to the Alert type.
+- Added inbox type help in Spearfish Copilot: it can look up your inbox item types and message templates, preview a template, and save, activate, roll back, retire or delete template versions once you confirm.
+- Web app: Improved version management on the Inbox Types pages: discarding a draft now deletes it, a retired version can be rolled back to, and a change to a version someone else edited since you opened it is refused with a notice.
+- Web app: Added icons for the new Action request and Task complete inbox types; items that moved to your workspace's own types still open their evaluation or transcript.
+
 ## 2026-12-15
 - Fixed Claude sometimes asking you to confirm a Spearfish Copilot action with a form while also showing the action's confirmation card, which left the card's Confirm button not working; Claude now asks you to press Confirm on the card.
 
